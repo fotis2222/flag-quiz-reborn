@@ -1,0 +1,7 @@
+C:\Users\archn\Documents\00-FOTIS DIAFORA\FOTIS\flag-quiz reborn\publish\flag-quiz reborn.exe
+C:\Users\archn\Documents\00-FOTIS DIAFORA\FOTIS\flag-quiz reborn\publish\flag-quiz reborn.dll
+C:\Users\archn\Documents\00-FOTIS DIAFORA\FOTIS\flag-quiz reborn\publish\flag-quiz reborn.deps.json
+C:\Users\archn\Documents\00-FOTIS DIAFORA\FOTIS\flag-quiz reborn\publish\flag-quiz reborn.runtimeconfig.json
+C:\Users\archn\Documents\00-FOTIS DIAFORA\FOTIS\flag-quiz reborn\publish\flag-quiz reborn.pdb
+C:\Users\archn\Documents\00-FOTIS DIAFORA\FOTIS\flag-quiz reborn\publish\Raylib-cs.dll
+C:\Users\archn\Documents\00-FOTIS DIAFORA\FOTIS\flag-quiz reborn\publish\raylib.dll

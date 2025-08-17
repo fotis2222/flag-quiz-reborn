@@ -1,0 +1,18 @@
+C:\Users\archn\Documents\00-FOTIS DIAFORA\FOTIS\flag-quiz reborn\bin\Release\net8.0\win-x64\flag-quiz reborn.exe
+C:\Users\archn\Documents\00-FOTIS DIAFORA\FOTIS\flag-quiz reborn\bin\Release\net8.0\win-x64\flag-quiz reborn.deps.json
+C:\Users\archn\Documents\00-FOTIS DIAFORA\FOTIS\flag-quiz reborn\bin\Release\net8.0\win-x64\flag-quiz reborn.runtimeconfig.json
+C:\Users\archn\Documents\00-FOTIS DIAFORA\FOTIS\flag-quiz reborn\bin\Release\net8.0\win-x64\flag-quiz reborn.dll
+C:\Users\archn\Documents\00-FOTIS DIAFORA\FOTIS\flag-quiz reborn\bin\Release\net8.0\win-x64\flag-quiz reborn.pdb
+C:\Users\archn\Documents\00-FOTIS DIAFORA\FOTIS\flag-quiz reborn\bin\Release\net8.0\win-x64\Raylib-cs.dll
+C:\Users\archn\Documents\00-FOTIS DIAFORA\FOTIS\flag-quiz reborn\bin\Release\net8.0\win-x64\raylib.dll
+C:\Users\archn\Documents\00-FOTIS DIAFORA\FOTIS\flag-quiz reborn\obj\Release\net8.0\win-x64\flag-quiz reborn.csproj.AssemblyReference.cache
+C:\Users\archn\Documents\00-FOTIS DIAFORA\FOTIS\flag-quiz reborn\obj\Release\net8.0\win-x64\flag-quiz reborn.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\archn\Documents\00-FOTIS DIAFORA\FOTIS\flag-quiz reborn\obj\Release\net8.0\win-x64\flag-quiz reborn.AssemblyInfoInputs.cache
+C:\Users\archn\Documents\00-FOTIS DIAFORA\FOTIS\flag-quiz reborn\obj\Release\net8.0\win-x64\flag-quiz reborn.AssemblyInfo.cs
+C:\Users\archn\Documents\00-FOTIS DIAFORA\FOTIS\flag-quiz reborn\obj\Release\net8.0\win-x64\flag-quiz reborn.csproj.CoreCompileInputs.cache
+C:\Users\archn\Documents\00-FOTIS DIAFORA\FOTIS\flag-quiz reborn\obj\Release\net8.0\win-x64\flag-quiz reborn.csproj.CopyComplete
+C:\Users\archn\Documents\00-FOTIS DIAFORA\FOTIS\flag-quiz reborn\obj\Release\net8.0\win-x64\flag-quiz reborn.dll
+C:\Users\archn\Documents\00-FOTIS DIAFORA\FOTIS\flag-quiz reborn\obj\Release\net8.0\win-x64\refint\flag-quiz reborn.dll
+C:\Users\archn\Documents\00-FOTIS DIAFORA\FOTIS\flag-quiz reborn\obj\Release\net8.0\win-x64\flag-quiz reborn.pdb
+C:\Users\archn\Documents\00-FOTIS DIAFORA\FOTIS\flag-quiz reborn\obj\Release\net8.0\win-x64\flag-quiz reborn.genruntimeconfig.cache
+C:\Users\archn\Documents\00-FOTIS DIAFORA\FOTIS\flag-quiz reborn\obj\Release\net8.0\win-x64\ref\flag-quiz reborn.dll

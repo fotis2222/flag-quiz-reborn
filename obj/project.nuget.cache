@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "CsJ+xtoJH8Au6vfd1I92vLofAS+OH7etEJVyhrfrStBQzZszlfZL4YUK+xBe1NVK8fnJ+LAH62cf5JYujoAlFQ==",
+  "success": true,
+  "projectFilePath": "C:\\Users\\archn\\Documents\\00-FOTIS DIAFORA\\FOTIS\\flag-quiz reborn\\flag-quiz reborn.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\archn\\.nuget\\packages\\raylib-cs\\7.0.1\\raylib-cs.7.0.1.nupkg.sha512"
+  ],
+  "logs": []
+}
